@@ -40,7 +40,7 @@ html[data-theme="black"] {
 html { scroll-behavior: smooth; background: var(--paper); }
 body {
   margin: 0; background: var(--paper); color: var(--text);
-  font: 18px/1.75 var(--sans);
+  font: 17px/1.75 var(--sans);
   -webkit-font-smoothing: antialiased;
 }
 a { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: var(--muted); transition: text-decoration-color .15s, opacity .15s; }
@@ -82,7 +82,7 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
 .affiliation { display: block; margin-top: 4px; font: italic 400 17px/1.4 var(--serif); color: var(--text); text-decoration: none; }
 .affiliation:hover { color: var(--ink); }
 .facts { list-style: none; padding: 0; margin: 40px 0 0; display: flex; flex-direction: column; gap: 18px; }
-.facts li { font-size: 18px; line-height: 1.5; color: var(--text); }
+.facts li { font-size: 17px; line-height: 1.5; color: var(--text); }
 .facts span { display: block; margin-bottom: 2px; font-size: 9.5px; color: var(--muted); }
 .social { display: flex; gap: 22px; margin: 40px 0 16px; }
 .social a { color: var(--ink); font-size: 18px; line-height: 1; text-decoration: none; transition: opacity .15s; }
@@ -109,7 +109,7 @@ main { flex: 1; min-width: 0; }
 #research .section-title { margin-top: 72px; }
 .interests b { display: inline-block; font: 700 20px/1.35 var(--sans); color: var(--ink); padding: 0 3px; margin-left: -3px;
   background: linear-gradient(transparent 56%, var(--c, transparent) 56%, var(--c, transparent) 90%, transparent 90%); }
-.interests small { display: block; margin-top: 4px; font-size: 18px; color: var(--muted); }
+.interests small { display: block; margin-top: 4px; font-size: 17px; color: var(--muted); }
 
 /* news */
 .news { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 26px; }
