@@ -14,9 +14,9 @@
   --muted: #706f6b;     /* labels, secondary text: neutral grey */
   --soft: #f4f2ed;      /* BibTeX panel */
   /* one colour per research interest; papers with a matching `topic` use it for their tag and highlights */
-  --c-reasoning: #f5e3a3;   /* cream yellow */
-  --c-agents: #c7dcbe;      /* sage green */
-  --c-provenance: #ebc5c5;  /* rose pink */
+  --c-reasoning: #f6dd83;   /* cream yellow */
+  --c-agents: #b5d3a9;      /* sage green */
+  --c-provenance: #e5acac;  /* rose pink */
   --serif: "Playfair Display", Georgia, "Times New Roman", serif;
   --display: var(--serif);
   --sans: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -28,9 +28,9 @@ html[data-theme="black"] {
   --text: #d8d0c1;
   --muted: #8e877b;
   --soft: #1e1d1b;
-  --c-reasoning: #f5e3a3;
-  --c-agents: #c7dcbe;
-  --c-provenance: #ebc5c5;
+  --c-reasoning: #f6dd83;
+  --c-agents: #b5d3a9;
+  --c-provenance: #e5acac;
 }
 
 /* ---------- base ---------- */
