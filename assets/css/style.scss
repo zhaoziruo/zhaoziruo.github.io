@@ -181,7 +181,7 @@ main { flex: 1; min-width: 0; }
   font-size: 10px; line-height: 16px; letter-spacing: .14em; color: var(--ink); background: var(--paper);
 }
 .education li:first-child .years { background: var(--ink); color: var(--paper); }
-.education b { display: block; font: 700 18px/1.4 var(--sans); color: var(--ink); }
+.education b { display: block; font: 400 18px/1.4 var(--sans); color: var(--ink); }
 .education small { display: block; margin-top: 4px; font: italic 400 15px/1.5 var(--sans); color: var(--ink); }
 
 footer { margin-top: 140px; font-size: 9.5px; color: var(--muted); }
