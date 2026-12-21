@@ -29,7 +29,7 @@ theme_color: cream
 
 # Footnote
 # You may use the option to disable the footnote, "Theme adapted from Minimal Light."
-enable_footnote: true
+enable_footnote: false
 
 # Google Analytics ID
 # Please remove this if you don't use Google Analytics
