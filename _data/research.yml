@@ -6,9 +6,9 @@
   key: reasoning
   desc: "Long-horizon and multi-turn reasoning"
 
-- title: "Agentic Systems"
+- title: "Multi-Agent Orchestration"
   key: agents
-  desc: "Adaptive orchestration"
+  desc: "Diagnosing and improving how LLMs coordinate agents under cost and access constraints"
 
 - title: "AI Provenance"
   key: provenance

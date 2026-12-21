@@ -101,12 +101,10 @@ main { flex: 1; min-width: 0; }
 .c-agents { --c: var(--c-agents); }
 .c-provenance { --c: var(--c-provenance); }
 
-/* research interests — pastel dot and highlighter stroke per interest; the pastels are fills, text stays dark */
+/* research interests — a pastel highlighter stroke per interest; the pastels are fills, text stays dark */
 .interests { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 28px; }
-.interests li { padding-left: 26px; }
-.interests b { position: relative; display: inline-block; font: 700 20px/1.35 var(--sans); color: var(--ink); padding: 0 3px; margin-left: -3px;
+.interests b { display: inline-block; font: 700 20px/1.35 var(--sans); color: var(--ink); padding: 0 3px; margin-left: -3px;
   background: linear-gradient(transparent 56%, var(--c, transparent) 56%, var(--c, transparent) 90%, transparent 90%); }
-.interests b::before { content: ""; position: absolute; left: -23px; top: calc(.675em - 5px); width: 10px; height: 10px; border-radius: 50%; background: var(--c, var(--ink)); }
 .interests small { display: block; margin-top: 4px; font-size: 15px; color: var(--muted); }
 
 /* news */
@@ -122,7 +120,7 @@ main { flex: 1; min-width: 0; }
 .label { display: inline-block; margin: 0 14px 12px 0; font-size: 10px; color: var(--muted); }
 .label-venue { padding: 5px 11px 4px; font-size: 11px; letter-spacing: .16em; color: var(--ink); background: var(--c, var(--soft)); border-radius: 2px; }
 .pub-topic { display: inline-block; margin: 0 14px 12px 0; font-size: 11px; color: var(--text); }
-.pub-topic::before { content: ""; display: inline-block; width: 9px; height: 9px; margin: 0 8px 0 0; border-radius: 50%; background: var(--c); vertical-align: -1px; }
+.pub-topic::before { content: ""; display: inline-block; width: 11px; height: 11px; margin: 0 8px 0 0; border-radius: 2.5px; background: var(--c); vertical-align: -1px; }
 .label-muted { padding: 4px 10px 3px; font-size: 11px; letter-spacing: .16em; border: 1px solid var(--muted); border-radius: 2px; }
 .label-note { color: var(--ink); }
 .pub-title { font: 700 19px/1.4 var(--sans); color: var(--ink); }
