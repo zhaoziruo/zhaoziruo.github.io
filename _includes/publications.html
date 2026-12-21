@@ -1,27 +1,27 @@
 <ol class="pubs">
 {% for pub in site.data.publications.main %}
-  {% assign tone = forloop.index0 | modulo: 3 %}
   <li class="pub">
-    <div class="thumb">
+    <div class="pub-side">
       {% if pub.image %}
-      <img src="{{ pub.image }}" alt="{{ pub.title }}">
+      <a class="pub-img-link" href="{{ pub.image }}" target="_blank" rel="noopener" title="Open full figure"><img class="pub-img" src="{{ pub.image }}" alt="Figure: {{ pub.title }}" loading="lazy"></a>
       {% else %}
-      <div class="tile tone{{ tone }}"><span>{{ pub.tile }}</span><small>{{ pub.tile_year }}</small></div>
+      <span class="pub-venue-big">{{ pub.tile }}</span>
+      <span class="pub-year">{{ pub.tile_year }}</span>
       {% endif %}
     </div>
     <div class="pub-body">
-      {% if pub.badge %}<span class="badge badge-{{ pub.badge_style | default: 'venue' }}">{{ pub.badge }}</span>{% endif %}
-      {% if pub.notes %}<span class="badge badge-note">{{ pub.notes }}</span>{% endif %}
+      {% if pub.badge %}<span class="label{% if pub.badge_style == 'preprint' %} label-muted{% endif %}">{{ pub.badge }}</span>{% endif %}
+      {% if pub.notes %}<span class="label label-note">{{ pub.notes }}</span>{% endif %}
       <div class="pub-title">{% if pub.pdf %}<a href="{{ pub.pdf }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</div>
       <div class="pub-authors">{{ pub.authors }}</div>
       <div class="pub-venue">{{ pub.conference }}</div>
       <div class="pub-links">
-        {% if pub.pdf %}<a class="btn btn-primary" href="{{ pub.pdf }}" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i>PDF</a>{% endif %}
-        {% if pub.arxiv %}<a class="btn" href="{{ pub.arxiv }}" target="_blank" rel="noopener"><i class="ai ai-arxiv"></i>arXiv</a>{% endif %}
-        {% if pub.openreview %}<a class="btn" href="{{ pub.openreview }}" target="_blank" rel="noopener"><i class="fa-regular fa-comments"></i>OpenReview</a>{% endif %}
-        {% if pub.code %}<a class="btn" href="{{ pub.code }}" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>Code</a>{% endif %}
-        {% if pub.page %}<a class="btn" href="{{ pub.page }}" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i>Project</a>{% endif %}
-        {% if pub.bibtex %}<button type="button" class="btn btn-bib" data-target="bib-{{ forloop.index }}"><i class="fa-solid fa-quote-right"></i>BibTeX</button>{% endif %}
+        {% if pub.pdf %}<a href="{{ pub.pdf }}" target="_blank" rel="noopener">PDF</a>{% endif %}
+        {% if pub.arxiv %}<a href="{{ pub.arxiv }}" target="_blank" rel="noopener">arXiv</a>{% endif %}
+        {% if pub.openreview %}<a href="{{ pub.openreview }}" target="_blank" rel="noopener">OpenReview</a>{% endif %}
+        {% if pub.code %}<a href="{{ pub.code }}" target="_blank" rel="noopener">Code</a>{% endif %}
+        {% if pub.page %}<a href="{{ pub.page }}" target="_blank" rel="noopener">Project</a>{% endif %}
+        {% if pub.bibtex %}<button type="button" class="btn-bib" data-target="bib-{{ forloop.index }}">BibTeX</button>{% endif %}
       </div>
       {% if pub.bibtex %}
       <div class="bibtex" id="bib-{{ forloop.index }}"><button type="button" class="bib-copy">Copy</button><pre>{{ pub.bibtex | strip | escape }}</pre></div>
