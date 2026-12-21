@@ -136,7 +136,7 @@ main { flex: 1; min-width: 0; }
 .pub-topic::before { content: ""; display: inline-block; width: 11px; height: 11px; margin: 0 8px 0 0; border-radius: 2.5px; background: var(--c); vertical-align: -1px; }
 .label-muted { padding: 5px 11px 4px; font-size: 11px; letter-spacing: .16em; color: var(--ink); background: var(--c-preprint); border-radius: 2px; }
 .label-note { color: var(--ink); }
-.pub-title { font: 700 16px/1.4 var(--sans); color: var(--ink); }
+.pub-title { font: 700 17px/1.4 var(--sans); color: var(--ink); }
 .pub-title a { text-decoration: none; }
 .pub-title a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
 .pub-authors { margin-top: 6px; font-size: 16px; }
