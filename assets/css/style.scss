@@ -14,9 +14,9 @@
   --muted: #8c8c8c;     /* labels, secondary text */
   --soft: #f4f2ed;      /* BibTeX panel */
   /* one colour per research interest; papers with a matching `topic` use it for their tag and highlights */
-  --c-reasoning: #3864cc;
-  --c-agents: #178a6e;
-  --c-provenance: #d14d6a;
+  --c-reasoning: #ffdb66;   /* butter yellow */
+  --c-agents: #b7d7a8;      /* mint green */
+  --c-provenance: #ea9a9a;  /* rose pink */
   --serif: "Playfair Display", Georgia, "Times New Roman", serif;
   --display: var(--serif);
   --sans: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -28,9 +28,9 @@ html[data-theme="black"] {
   --text: #d8d0c1;
   --muted: #8e877b;
   --soft: #1e1d1b;
-  --c-reasoning: #8fb0f0;
-  --c-agents: #6fd1b4;
-  --c-provenance: #f29bb0;
+  --c-reasoning: #ffdb66;
+  --c-agents: #b7d7a8;
+  --c-provenance: #ea9a9a;
 }
 
 /* ---------- base ---------- */
@@ -101,11 +101,12 @@ main { flex: 1; min-width: 0; }
 .c-agents { --c: var(--c-agents); }
 .c-provenance { --c: var(--c-provenance); }
 
-/* research interests — a coloured dot and title per interest */
+/* research interests — pastel dot and highlighter stroke per interest; the pastels are fills, text stays dark */
 .interests { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 28px; }
 .interests li { padding-left: 26px; }
-.interests b { position: relative; display: block; font: 700 20px/1.35 var(--sans); color: var(--c, var(--ink)); }
-.interests b::before { content: ""; position: absolute; left: -26px; top: calc(.675em - 4px); width: 8px; height: 8px; border-radius: 50%; background: var(--c, var(--ink)); }
+.interests b { position: relative; display: inline-block; font: 700 20px/1.35 var(--sans); color: var(--ink); padding: 0 3px; margin-left: -3px;
+  background: linear-gradient(transparent 56%, var(--c, transparent) 56%, var(--c, transparent) 90%, transparent 90%); }
+.interests b::before { content: ""; position: absolute; left: -23px; top: calc(.675em - 5px); width: 10px; height: 10px; border-radius: 50%; background: var(--c, var(--ink)); }
 .interests small { display: block; margin-top: 4px; font-size: 15px; color: var(--muted); }
 
 /* news */
@@ -119,9 +120,9 @@ main { flex: 1; min-width: 0; }
 .pubs { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 72px; }
 .pub-body { min-width: 0; }
 .label { display: inline-block; margin: 0 14px 12px 0; font-size: 10px; color: var(--muted); }
-.label-venue { padding: 5px 11px 4px; font-size: 11px; letter-spacing: .16em; color: #fff; background: var(--c, var(--ink)); border-radius: 2px; }
-.pub-topic { display: inline-block; margin: 0 14px 12px 0; font-size: 11px; color: var(--c); }
-.pub-topic::before { content: ""; display: inline-block; width: 7px; height: 7px; margin: 0 8px 1px 0; border-radius: 50%; background: var(--c); }
+.label-venue { padding: 5px 11px 4px; font-size: 11px; letter-spacing: .16em; color: var(--ink); background: var(--c, var(--soft)); border-radius: 2px; }
+.pub-topic { display: inline-block; margin: 0 14px 12px 0; font-size: 11px; color: var(--text); }
+.pub-topic::before { content: ""; display: inline-block; width: 9px; height: 9px; margin: 0 8px 0 0; border-radius: 50%; background: var(--c); vertical-align: -1px; }
 .label-muted { padding: 4px 10px 3px; font-size: 11px; letter-spacing: .16em; border: 1px solid var(--muted); border-radius: 2px; }
 .label-note { color: var(--ink); }
 .pub-title { font: 700 19px/1.4 var(--sans); color: var(--ink); }
@@ -131,7 +132,8 @@ main { flex: 1; min-width: 0; }
 .pub-venue { font: italic 400 16px/1.5 var(--serif); color: var(--muted); }
 .pub-venue strong { color: var(--muted); font-weight: 400; }
 .pub-summary { margin: 14px 0 0; max-width: 680px; font-size: 15.5px; line-height: 1.7; color: var(--text); }
-.pub-summary mark { background: none; color: var(--c, var(--ink)); font-weight: 700; }
+.pub-summary mark { color: var(--ink); font-weight: 700; background: none; }
+.pub[class*="c-"] .pub-summary mark { padding: 0 2px; background: linear-gradient(transparent 55%, var(--c) 55%, var(--c) 92%, transparent 92%); }
 .pub-links { display: flex; flex-wrap: wrap; gap: 26px; margin-top: 18px; }
 .pub-links a, .pub-links button {
   font-size: 10.5px; color: var(--ink); background: none; border: none; padding: 0; cursor: pointer;
