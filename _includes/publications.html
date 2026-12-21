@@ -10,6 +10,7 @@
       <div class="pub-authors">{{ pub.authors }}</div>
       <div class="pub-venue">{{ pub.conference }}</div>
       {% if pub.summary %}<p class="pub-summary">{{ pub.summary | strip }}</p>{% endif %}
+      {% if pub.pdf or pub.arxiv or pub.openreview or pub.code or pub.page or pub.bibtex %}
       <div class="pub-links">
         {% if pub.pdf %}<a href="{{ pub.pdf }}" target="_blank" rel="noopener">PDF</a>{% endif %}
         {% if pub.arxiv %}<a href="{{ pub.arxiv }}" target="_blank" rel="noopener">arXiv</a>{% endif %}
@@ -18,6 +19,7 @@
         {% if pub.page %}<a href="{{ pub.page }}" target="_blank" rel="noopener">Project</a>{% endif %}
         {% if pub.bibtex %}<button type="button" class="btn-bib" data-target="bib-{{ forloop.index }}">BibTeX</button>{% endif %}
       </div>
+      {% endif %}
       {% if pub.bibtex %}
       <div class="bibtex" id="bib-{{ forloop.index }}"><button type="button" class="bib-copy">Copy</button><pre>{{ pub.bibtex | strip | escape }}</pre></div>
       {% endif %}
