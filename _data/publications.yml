@@ -1,13 +1,66 @@
+# Publications, newest first.
+#
+# Fields:
+#   title, authors, conference   — text shown on the page (HTML allowed)
+#   badge                        — short venue label shown above the title
+#   badge_style                  — "venue" (filled) or "preprint" (light)
+#   tile / tile_year             — text on the placeholder thumbnail
+#   image                        — optional: path to a teaser figure, e.g. ./assets/img/teasers/iclr27.png
+#                                  (replaces the gradient placeholder)
+#   pdf, arxiv, openreview, code, page — optional links, each becomes a button
+#   notes                        — optional highlight, e.g. "Oral" / "Spotlight"
+#   bibtex                       — optional BibTeX text; adds a "BibTeX" button that expands it
+
 main:
-   
+
+  - title: "Cost or Coverage: Agent Orchestration under Access Scopes"
+    authors: "<strong>Ziruo Zhao</strong>, Zining Zhu"
+    conference: "International Conference on Learning Representations <strong>(ICLR)</strong>, 2027."
+    badge: "ICLR 2027"
+    badge_style: venue
+    tile: "ICLR"
+    tile_year: "2027"
+    pdf: "https://openreview.net/pdf?id=sayIgYD0hi"
+    openreview: "https://openreview.net/forum?id=sayIgYD0hi"
+    bibtex: |
+      @inproceedings{zhao2027cost,
+        title={Cost or Coverage: Agent Orchestration under Access Scopes},
+        author={Zhao, Ziruo and Zhu, Zining},
+        booktitle={The Fifteenth International Conference on Learning Representations},
+        year={2027},
+        url={https://openreview.net/forum?id=sayIgYD0hi}
+      }
+
   - title: "Towards Fine-grained and Robust Detection of Human–AI Co-authorship"
     authors: "<strong>Ziruo Zhao</strong>, Jie Fu, Wendy Hui Wang, Zining Zhu"
     conference: "Findings of the Conference on Empirical Methods in Natural Language Processing <strong>(EMNLP)</strong>, 2026."
-    pdf: https://aclanthology.org/2026.findings-emnlp.1365.pdf
-    #bibtex: https://aclanthology.org/2026.findings-emnlp.1365.bib
-
+    badge: "EMNLP 2026 Findings"
+    badge_style: venue
+    tile: "EMNLP"
+    tile_year: "2026"
+    pdf: "https://aclanthology.org/2026.findings-emnlp.1365.pdf"
+    bibtex: |
+      @inproceedings{zhao2026towards,
+        title={Towards Fine-grained and Robust Detection of Human--AI Co-authorship},
+        author={Zhao, Ziruo and Fu, Jie and Wang, Wendy Hui and Zhu, Zining},
+        booktitle={Findings of the Association for Computational Linguistics: EMNLP 2026},
+        year={2026},
+        url={https://aclanthology.org/2026.findings-emnlp.1365/}
+      }
 
   - title: "Contrastive Learning with Nasty Noise"
     authors: "<strong>Ziruo Zhao</strong>"
     conference: "arXiv preprint, 2025."
+    badge: "Preprint"
+    badge_style: preprint
+    tile: "arXiv"
+    tile_year: "2025"
     pdf: "https://arxiv.org/pdf/2502.17872"
+    arxiv: "https://arxiv.org/abs/2502.17872"
+    bibtex: |
+      @article{zhao2025contrastive,
+        title={Contrastive Learning with Nasty Noise},
+        author={Zhao, Ziruo},
+        journal={arXiv preprint arXiv:2502.17872},
+        year={2025}
+      }

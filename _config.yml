@@ -2,13 +2,16 @@
 title: Ziruo Zhao
 position: Ph.D. Student
 affiliation: Stevens Institute of Technology
+affiliation_link: https://www.stevens.edu/
 email: zzhao83 (at) stevens.edu
+location: Hoboken, NJ
+tagline: LLM Reasoning & Agents
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Ziruo Zhao, Stevens Institute of Technology, large language models, LLM reasoning, agentic systems, LLM evaluation
+description: Ziruo Zhao is a Ph.D. student in Computer Science at Stevens Institute of Technology, working on LLM reasoning, agentic systems, and evaluation.
+canonical: https://zhaoziruo.github.io/
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
@@ -24,16 +27,8 @@ favicon: ./assets/img/favicon.png
 favicon_dark: ./assets/img/favicon-dark.png
 
 # Footnote
-# You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
+# You may use the option to disable the footnote, "Theme adapted from Minimal Light."
 enable_footnote: true
-
-# Auto Dark Mode
-# You may use the option to disable the automatic dark theme
-auto_dark_mode: true
-
-# Font
-# You can use this option to choose between Serif or Sans Serif fonts.
-font: "Serif" # or "Sans Serif"
 
 # Google Analytics ID
 # Please remove this if you don't use Google Analytics
