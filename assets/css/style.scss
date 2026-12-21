@@ -107,7 +107,7 @@ main { flex: 1; min-width: 0; }
 .interests { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 24px; }
 /* About → Research is tighter than the other section breaks (the lead text already ends with a 22px paragraph margin). */
 #research .section-title { margin-top: 72px; }
-.interests b { display: inline-block; font: 700 20px/1.35 var(--sans); color: var(--ink); padding: 0 3px; margin-left: -3px;
+.interests b { display: inline-block; font: 700 19px/1.35 var(--sans); color: var(--ink); padding: 0 3px; margin-left: -3px;
   background: linear-gradient(transparent 56%, var(--c, transparent) 56%, var(--c, transparent) 90%, transparent 90%); }
 .interests small { display: block; margin-top: 4px; font-size: 17px; color: var(--muted); }
 
@@ -177,7 +177,7 @@ main { flex: 1; min-width: 0; }
   font-size: 10px; line-height: 16px; letter-spacing: .14em; color: var(--ink); background: var(--paper);
 }
 .education li:first-child .years { background: var(--ink); color: var(--paper); }
-.education b { display: block; font: 700 19px/1.4 var(--sans); color: var(--ink); }   /* same as paper titles */
+.education b { display: block; font: 700 18px/1.4 var(--sans); color: var(--ink); }
 .education small { display: block; margin-top: 4px; font: italic 400 15px/1.5 var(--sans); color: var(--ink); }
 
 footer { margin-top: 140px; font-size: 9.5px; color: var(--muted); }
@@ -217,7 +217,7 @@ footer a:hover { color: var(--ink); }
   .years { justify-self: start; }
   .education li { align-items: start; }
   .education b { font-size: 17px; }
-  .interests b { font-size: 18px; }
+  .interests b { font-size: 17px; }
 }
 @media print {
   .topnav, .social, .pub-links { display: none; }
