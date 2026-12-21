@@ -116,7 +116,7 @@ main { flex: 1; min-width: 0; }
 .interests small { display: block; margin-top: 4px; font-size: 17px; color: var(--muted); }
 
 /* news */
-.news { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 26px; }
+.news { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 16px; }
 .news li { display: flex; gap: 36px; font-size: 17px; }
 .date { flex: none; width: 96px; font-size: 10.5px; color: var(--muted); line-height: 29px; }
 .tag-new { margin-right: 10px; font-size: 10px; color: var(--ink); }
@@ -134,7 +134,7 @@ main { flex: 1; min-width: 0; }
 .pub-title { font: 700 15.5px/1.4 var(--sans); color: var(--ink); }
 .pub-title a { text-decoration: none; }
 .pub-title a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
-.pub-authors { margin-top: 14px; font-size: 15.5px; }
+.pub-authors { margin-top: 6px; font-size: 15.5px; }
 .pub-venue { font: italic 400 15px/1.5 var(--sans); color: var(--muted); }
 .pub-venue strong { color: var(--muted); font-weight: 400; }
 .pub-summary { margin: 14px 0 0; font-size: 15.5px; line-height: 1.7; color: var(--text); }
