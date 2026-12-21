@@ -1,0 +1,8 @@
+# News, newest first. Set `new: true` to show a "NEW" tag. Text may contain HTML.
+
+- date: "Dec 2026"
+  new: true
+  text: "Our paper on agent orchestration under access scopes was accepted to <strong>ICLR 2027</strong>."
+
+- date: "Aug 2026"
+  text: "Our paper on fine-grained human–AI co-authorship detection was accepted to <strong>EMNLP 2026 Findings</strong>."
