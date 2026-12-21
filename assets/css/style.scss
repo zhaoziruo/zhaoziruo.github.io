@@ -14,7 +14,7 @@
   --muted: #706f6b;     /* labels, secondary text: neutral grey */
   --soft: #f4f2ed;      /* BibTeX panel */
   --c-preprint: #c2deef; /* light blue: preprints / papers without a topic */
-  --c-rosie: #e5acac;    /* pink "Rosie" mark in the top bar */
+  --c-rosie: #dc9fa3;    /* pink "Rosie" mark in the top bar */
   /* one colour per research interest; papers with a matching `topic` use it for their tag and highlights */
   --c-reasoning: #f6dd83;   /* cream yellow */
   --c-agents: #b5d3a9;      /* sage green */
@@ -31,7 +31,7 @@ html[data-theme="black"] {
   --muted: #8e877b;
   --soft: #1e1d1b;
   --c-preprint: #c2deef;
-  --c-rosie: #e5acac;
+  --c-rosie: #dc9fa3;
   --c-reasoning: #f6dd83;
   --c-agents: #b5d3a9;
   --c-provenance: #e5acac;
@@ -66,7 +66,7 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
   max-width: 1180px; height: 100%; margin: 0 auto; padding: 0 40px;
   display: flex; align-items: center; justify-content: space-between;
 }
-.nav-mark { font: italic 400 26px/1 var(--serif); color: var(--c-rosie); text-decoration: none; letter-spacing: .01em; }
+.nav-mark { font: italic 400 21px/1 var(--serif); color: var(--c-rosie); text-decoration: none; letter-spacing: .01em; }
 .nav-mark:hover { opacity: .75; }
 .nav-links { display: flex; gap: 34px; }
 .nav-links a { font-size: 10.5px; color: var(--muted); text-decoration: none; }
