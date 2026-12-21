@@ -20,7 +20,7 @@ main:
     topic: agents
     badge: "ICLR 2027"
     summary: >-
-      We introduce a benchmark to evaluate how LLMs coordinate specialized agents under <mark>heterogeneous information access</mark> and resource constraints. We identify two distinct orchestration behaviors, <mark>narrow commitment and broad hedging</mark>, revealing a fundamental challenge in balancing evidence coverage and resource efficiency. We further examine how different forms of feedback influence subsequent routing decisions.
+      We introduce <mark>CoC-Bench</mark>, a benchmark for evaluating how LLMs identify relevant information sources and allocate agents under overlapping access scopes and varying costs. We uncover two distinct orchestration behaviors, <mark>narrow commitment and broad hedging</mark>, that expose a trade-off between evidence coverage and resource efficiency. We further examine how outcome and cost feedback shape subsequent routing decisions. Our findings show that LLMs respond effectively to individual source or cost signals but struggle to jointly optimize coverage and cost.
     badge_style: venue
 
   - title: "Towards Fine-grained and Robust Detection of Human–AI Co-authorship"
