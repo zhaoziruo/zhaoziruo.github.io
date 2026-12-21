@@ -1,13 +1,13 @@
-# Research interests. `icon` is a Font Awesome 6 icon name (https://fontawesome.com/search?ic=free).
+# Research interests. `icon` is the name of a line drawing in _includes/icons/ (reasoning, agents, evaluation).
 
 - title: "LLM Reasoning"
   desc: "Long-horizon and multi-turn reasoning"
-  icon: "fa-solid fa-brain"
+  icon: reasoning
 
 - title: "Agentic Systems"
   desc: "Adaptive orchestration"
-  icon: "fa-solid fa-diagram-project"
+  icon: agents
 
 - title: "LLM Evaluation"
   desc: "Capabilities, efficiency, reliability, and robustness"
-  icon: "fa-solid fa-chart-simple"
+  icon: evaluation

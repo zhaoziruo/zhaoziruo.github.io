@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
+<html lang="{{ site.lang | default: "en-US" }}" data-theme="{{ site.theme_color | default: "cream" }}">
   <head>
     <title>{{ site.title }} | {{ site.affiliation }}</title>
 
@@ -11,7 +11,7 @@
     {% if site.canonical %}<link rel="canonical" href="{{ site.canonical }}"/>{% endif %}
     <meta property="og:title" content="{{ site.title }}">
     <meta property="og:description" content="{{ site.description }}">
-    <meta name="theme-color" content="#ffffff">
+    <meta name="theme-color" content="{% if site.theme_color == "black" %}#121212{% else %}#fbf9f4{% endif %}">
 
     <link rel="icon" media="(prefers-color-scheme:dark)" href="{{ site.favicon_dark }}" type="image/png" />
     <link rel="icon" media="(prefers-color-scheme:light)" href="{{ site.favicon }}" type="image/png" />
@@ -19,7 +19,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="./assets/css/style.css">
@@ -28,12 +28,12 @@
 
     <nav class="topnav">
       <div class="topnav-inner">
-        <a class="logo" href="#about">{{ site.title }}</a>
         <div class="nav-links">
-          <a href="#about" class="active"><i class="fa-regular fa-user"></i><span>About</span></a>
-          <a href="#news"><i class="fa-regular fa-newspaper"></i><span>News</span></a>
-          <a href="#publications"><i class="fa-solid fa-book-open"></i><span>Publications</span></a>
-          <a href="#education"><i class="fa-solid fa-graduation-cap"></i><span>Education</span></a>
+          <a href="#about" class="active">About</a>
+          <a href="#research">Research</a>
+          <a href="#news">News</a>
+          <a href="#publications">Publications</a>
+          <a href="#education">Education</a>
         </div>
       </div>
     </nav>
@@ -47,9 +47,9 @@
         {% if site.affiliation %}<a class="affiliation" href="{{ site.affiliation_link }}" target="_blank" rel="noopener">{{ site.affiliation }}</a>{% endif %}
 
         <ul class="facts">
-          {% if site.tagline %}<li><i class="fa-solid fa-brain"></i>{{ site.tagline }}</li>{% endif %}
-          {% if site.email %}<li><i class="fa-regular fa-envelope"></i>{{ site.email }}</li>{% endif %}
-          {% if site.location %}<li><i class="fa-solid fa-location-dot"></i>{{ site.location }}</li>{% endif %}
+          {% if site.tagline %}<li><span>Focus</span>{{ site.tagline }}</li>{% endif %}
+          {% if site.email %}<li><span>Email</span>{{ site.email }}</li>{% endif %}
+          {% if site.location %}<li><span>Based in</span>{{ site.location }}</li>{% endif %}
         </ul>
 
         <div class="social">
@@ -75,7 +75,7 @@
           <ul class="interests">
             {% for item in site.data.research %}
             <li>
-              <span class="icon"><i class="{{ item.icon }}"></i></span>
+              <span class="line-icon">{% include icons/{{ item.icon }}.svg %}</span>
               <span><b>{{ item.title }}</b><small>{{ item.desc }}</small></span>
             </li>
             {% endfor %}
@@ -90,7 +90,7 @@
             {% for item in site.data.news %}
             <li>
               <span class="date">{{ item.date }}</span>
-              <span>{% if item.new %}<span class="tag-new">NEW</span>{% endif %}{{ item.text }}</span>
+              <span>{% if item.new %}<span class="tag-new">New</span>{% endif %}{{ item.text }}</span>
             </li>
             {% endfor %}
           </ul>
@@ -108,8 +108,8 @@
           <ul class="education">
             {% for item in site.data.education %}
             <li>
-              <span class="dot"></span>
-              <span><b>{{ item.school }}</b><small>{{ item.degree }}{% if item.years and item.years != "" %} · {{ item.years }}{% endif %}</small></span>
+              <span><b>{{ item.school }}</b><small>{{ item.degree }}</small></span>
+              {% if item.years and item.years != "" %}<span class="years">{{ item.years }}</span>{% endif %}
             </li>
             {% endfor %}
           </ul>
@@ -142,7 +142,7 @@
       });
       // Highlight the nav link of the section in view
       var links = document.querySelectorAll('.nav-links a');
-      var targets = ['about', 'news', 'publications', 'education'].map(function (id) { return document.getElementById(id); });
+      var targets = ['about', 'research', 'news', 'publications', 'education'].map(function (id) { return document.getElementById(id); });
       function onScroll() {
         var current = 'about';
         targets.forEach(function (el) { if (el && el.getBoundingClientRect().top < 140) current = el.id; });
