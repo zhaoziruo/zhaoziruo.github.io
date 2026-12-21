@@ -50,7 +50,7 @@ img { max-width: 100%; }
 section { scroll-margin-top: calc(var(--nav-h) + 24px); }
 
 /* tiny uppercase labels */
-.label, .pub-topic, .date, .tag-new, .years, .facts span, .position, .updated, .nav-links a, .pub-links a, .pub-links button, footer {
+.label, .pub-topic, .date, .tag-new, .years, .facts span, .position, .affiliation, .updated, .nav-links a, .pub-links a, .pub-links button, footer {
   font-family: var(--sans); text-transform: uppercase; letter-spacing: .18em; font-weight: 700;
 }
 
@@ -71,18 +71,18 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
 /* ---------- two-column shell ---------- */
 .shell {
   max-width: 1180px; margin: 0 auto; padding: 72px 40px 64px;
-  display: flex; gap: 110px; align-items: flex-start;
+  display: flex; gap: 80px; align-items: flex-start;
 }
 
 /* ---------- left: profile ---------- */
-.profile { width: 230px; flex: none; position: sticky; top: calc(var(--nav-h) + 56px); }
+.profile { width: 260px; flex: none; position: sticky; top: calc(var(--nav-h) + 56px); }
 .photo { width: 168px; height: 168px; border-radius: 50%; object-fit: cover; display: block; }
 .profile h1 { font: 400 40px/1.05 var(--display); color: var(--ink); margin: 34px 0 16px; letter-spacing: .015em; }
 .position { display: block; font-size: 10.5px; color: var(--ink); }
-.affiliation { display: block; margin-top: 4px; font: italic 400 17px/1.4 var(--serif); color: var(--text); text-decoration: none; }
+.affiliation { display: block; margin-top: 6px; font-size: 10.5px; line-height: 1.5; white-space: nowrap; color: var(--ink); text-decoration: none; }
 .affiliation:hover { color: var(--ink); }
 .facts { list-style: none; padding: 0; margin: 40px 0 0; display: flex; flex-direction: column; gap: 18px; }
-.facts li { font-size: 14.5px; line-height: 1.5; color: var(--text); }
+.facts li { font-size: 17px; line-height: 1.5; color: var(--text); }
 .facts span { display: block; margin-bottom: 2px; font-size: 9.5px; color: var(--muted); }
 .social { display: flex; gap: 22px; margin: 40px 0 16px; }
 .social a { color: var(--ink); font-size: 18px; line-height: 1; text-decoration: none; transition: opacity .15s; }
@@ -97,17 +97,19 @@ main { flex: 1; min-width: 0; }
 .intro p:first-of-type { font: 400 22px/1.55 var(--serif); color: var(--ink); margin-bottom: 26px; }
 .intro strong { font-weight: 700; }
 
-.section-title { margin: 104px 0 30px; font: 400 36px/1.1 var(--display); color: var(--ink); letter-spacing: .02em; }
+.section-title { margin: 83px 0 30px; font: 400 36px/1.1 var(--display); color: var(--ink); letter-spacing: .02em; }
 
 .c-reasoning { --c: var(--c-reasoning); }
 .c-agents { --c: var(--c-agents); }
 .c-provenance { --c: var(--c-provenance); }
 
 /* research interests — a pastel highlighter stroke per interest; the pastels are fills, text stays dark */
-.interests { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 28px; }
-.interests b { display: inline-block; font: 700 20px/1.35 var(--sans); color: var(--ink); padding: 0 3px; margin-left: -3px;
+.interests { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 24px; }
+/* About → Research is tighter than the other section breaks (the lead text already ends with a 22px paragraph margin). */
+#research .section-title { margin-top: 72px; }
+.interests b { display: inline-block; font: 700 19px/1.35 var(--sans); color: var(--ink); padding: 0 3px; margin-left: -3px;
   background: linear-gradient(transparent 56%, var(--c, transparent) 56%, var(--c, transparent) 90%, transparent 90%); }
-.interests small { display: block; margin-top: 4px; font-size: 15px; color: var(--muted); }
+.interests small { display: block; margin-top: 4px; font-size: 17px; color: var(--muted); }
 
 /* news */
 .news { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 26px; }
@@ -117,7 +119,7 @@ main { flex: 1; min-width: 0; }
 .tag-new::after { content: " —"; letter-spacing: 0; }
 
 /* publications */
-.pubs { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 72px; }
+.pubs { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 61px; }
 .pub-body { min-width: 0; }
 .label { display: inline-block; margin: 0 14px 12px 0; font-size: 10px; color: var(--muted); }
 .label-venue { padding: 5px 11px 4px; font-size: 11px; letter-spacing: .16em; color: var(--ink); background: var(--c, var(--soft)); border-radius: 2px; }
@@ -175,7 +177,7 @@ main { flex: 1; min-width: 0; }
   font-size: 10px; line-height: 16px; letter-spacing: .14em; color: var(--ink); background: var(--paper);
 }
 .education li:first-child .years { background: var(--ink); color: var(--paper); }
-.education b { display: block; font: 700 19px/1.4 var(--sans); color: var(--ink); }   /* same as paper titles */
+.education b { display: block; font: 700 18px/1.4 var(--sans); color: var(--ink); }
 .education small { display: block; margin-top: 4px; font: italic 400 15px/1.5 var(--sans); color: var(--ink); }
 
 footer { margin-top: 140px; font-size: 9.5px; color: var(--muted); }
@@ -193,10 +195,12 @@ footer a:hover { color: var(--ink); }
   .photo { grid-row: span 3; width: 112px; height: 112px; }
   .profile h1 { margin: 0 0 8px; font-size: 32px; }
   .facts, .social, .updated { grid-column: 1 / -1; }
+  .affiliation { white-space: normal; }
   .facts { margin-top: 32px; }
   .social { margin-top: 28px; }
   .topnav-inner { padding: 0 24px; }
-  .section-title { font-size: 34px; margin-top: 88px; }
+  .section-title { font-size: 34px; margin-top: 70px; }
+  #research .section-title { margin-top: 60px; }
 }
 @media (max-width: 560px) {
   :root { --nav-h: 60px; }
@@ -205,7 +209,8 @@ footer a:hover { color: var(--ink); }
   .nav-links { gap: 14px; }
   .nav-links a { font-size: 9px; letter-spacing: .1em; }
   .intro p:first-of-type { font-size: 19px; }
-  .section-title { font-size: 29px; margin: 76px 0 26px; }
+  .section-title { font-size: 29px; margin: 61px 0 26px; }
+  #research .section-title { margin-top: 52px; }
   .pub-title { font-size: 17px; }
   .news li { flex-direction: column; gap: 0; }
   .education li { grid-template-columns: 1fr; row-gap: 12px; }
@@ -213,7 +218,7 @@ footer a:hover { color: var(--ink); }
   .years { justify-self: start; }
   .education li { align-items: start; }
   .education b { font-size: 17px; }
-  .interests b { font-size: 18px; }
+  .interests b { font-size: 17px; }
 }
 @media print {
   .topnav, .social, .pub-links { display: none; }
