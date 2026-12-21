@@ -20,9 +20,7 @@ main:
     topic: agents
     badge: "ICLR 2027"
     summary: >-
-      An evaluation framework for multi-agent LLM systems in retrieval-augmented settings. Controlled experiments
-      vary <mark>information access</mark> and <mark>cost signals</mark> to isolate how an orchestrator assigns agents,
-      weighing task completion against resource efficiency.
+      We introduce a benchmark to evaluate how LLMs coordinate specialized agents under <mark>heterogeneous information access and resource constraints</mark>. We identify two distinct orchestration behaviors, <mark>narrow commitment and broad hedging</mark>, revealing a fundamental challenge in balancing evidence coverage and resource efficiency. We further examine how different forms of feedback influence subsequent routing decisions.
     badge_style: venue
     pdf: "https://openreview.net/pdf?id=sayIgYD0hi"
     openreview: "https://openreview.net/forum?id=sayIgYD0hi"
@@ -41,9 +39,7 @@ main:
     topic: provenance
     badge: "EMNLP 2026 Findings"
     summary: >-
-      A <mark>four-class provenance framework</mark> that tells apart levels of AI involvement in co-authored text,
-      from surface edits to discourse restructuring. Training-data augmentation lifts F1 under adversarial
-      paraphrasing from <mark>0.756 to 0.951</mark>.
+      We introduce a <mark>fine-grained text provenance framework</mark> that distinguishes varying degrees of AI involvement, from surface-level polishing to discourse restructuring. We investigate how <mark>adversarial paraphrasing</mark> blurs the boundaries between co-authorship categories and demonstrate that <mark>adversarial data augmentation</mark> improves detection robustness and generalization across text generators.
     badge_style: venue
     pdf: "https://aclanthology.org/2026.findings-emnlp.1365.pdf"
     bibtex: |
@@ -61,9 +57,7 @@ main:
     conference: "arXiv preprint, 2025."
     badge: "Preprint"
     summary: >-
-      The theoretical limits of contrastive learning when an adversary modifies or replaces training samples.
-      PAC and VC-dimension analysis give <mark>lower and upper sample-complexity bounds</mark>, plus
-      <mark>data-dependent bounds</mark> for ℓ2-based objectives.
+      We study the theoretical limits of contrastive learning under <mark>adversarial sample corruption</mark>. Using PAC learning and VC-dimension analysis, we establish <mark>upper and lower bounds on sample complexity</mark> and characterize the conditions under which reliable learning remains possible. We further derive <mark>data-dependent generalization bounds</mark> for contrastive learning with multiple negative samples.
     badge_style: preprint
     pdf: "https://arxiv.org/pdf/2502.17872"
     arxiv: "https://arxiv.org/abs/2502.17872"
