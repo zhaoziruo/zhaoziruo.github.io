@@ -13,4 +13,4 @@ Hi! I'm a Ph.D. student in Computer Science at Stevens Institute of Technology, 
 
 I am particularly interested in long-horizon reasoning, agent orchestration, and AI provenance. My work combines empirical evaluation with theoretical analysis to study the reliability and efficiency of AI systems.
 
-I am currently seeking Research Scientist and Applied Scientist internships.
+I’m currently looking for Summer 2027 internships in research and applied science.
