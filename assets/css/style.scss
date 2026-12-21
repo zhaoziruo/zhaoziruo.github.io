@@ -14,7 +14,7 @@
   --muted: #706f6b;     /* labels, secondary text: neutral grey */
   --soft: #f4f2ed;      /* BibTeX panel */
   --c-preprint: #c2deef; /* light blue: preprints / papers without a topic */
-  --c-rosie: #d4949a;    /* pink "Rosie" mark in the top bar */
+  --c-rosie: #e5acac;    /* pink "Rosie" mark in the top bar */
   /* one colour per research interest; papers with a matching `topic` use it for their tag and highlights */
   --c-reasoning: #f6dd83;   /* cream yellow */
   --c-agents: #b5d3a9;      /* sage green */
@@ -31,7 +31,7 @@ html[data-theme="black"] {
   --muted: #8e877b;
   --soft: #1e1d1b;
   --c-preprint: #c2deef;
-  --c-rosie: #d4949a;
+  --c-rosie: #e5acac;
   --c-reasoning: #f6dd83;
   --c-agents: #b5d3a9;
   --c-provenance: #e5acac;
