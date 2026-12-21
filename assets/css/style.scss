@@ -13,7 +13,7 @@
   --text: #242321;      /* body text: soft black */
   --muted: #706f6b;     /* labels, secondary text: neutral grey */
   --soft: #f4f2ed;      /* BibTeX panel */
-  --hl-grey: #e2e0da;   /* highlighter for papers without a topic */
+  --c-preprint: #b0cbe6; /* light blue: preprints / papers without a topic */
   /* one colour per research interest; papers with a matching `topic` use it for their tag and highlights */
   --c-reasoning: #f6dd83;   /* cream yellow */
   --c-agents: #b5d3a9;      /* sage green */
@@ -29,7 +29,7 @@ html[data-theme="black"] {
   --text: #d8d0c1;
   --muted: #8e877b;
   --soft: #1e1d1b;
-  --hl-grey: #3a3935;
+  --c-preprint: #b0cbe6;
   --c-reasoning: #f6dd83;
   --c-agents: #b5d3a9;
   --c-provenance: #e5acac;
@@ -123,7 +123,7 @@ main { flex: 1; min-width: 0; }
 .label-venue { padding: 5px 11px 4px; font-size: 11px; letter-spacing: .16em; color: var(--ink); background: var(--c, var(--soft)); border-radius: 2px; }
 .pub-topic { display: inline-block; margin: 0 14px 12px 0; font-size: 11px; color: var(--text); }
 .pub-topic::before { content: ""; display: inline-block; width: 11px; height: 11px; margin: 0 8px 0 0; border-radius: 2.5px; background: var(--c); vertical-align: -1px; }
-.label-muted { padding: 4px 10px 3px; font-size: 11px; letter-spacing: .16em; border: 1px solid var(--muted); border-radius: 2px; }
+.label-muted { padding: 5px 11px 4px; font-size: 11px; letter-spacing: .16em; color: var(--ink); background: var(--c-preprint); border-radius: 2px; }
 .label-note { color: var(--ink); }
 .pub-title { font: 700 19px/1.4 var(--sans); color: var(--ink); }
 .pub-title a { text-decoration: none; }
@@ -133,7 +133,7 @@ main { flex: 1; min-width: 0; }
 .pub-venue strong { color: var(--muted); font-weight: 400; }
 .pub-summary { margin: 14px 0 0; max-width: 680px; font-size: 15.5px; line-height: 1.7; color: var(--text); }
 /* highlighter stroke in the topic colour; papers without a topic get a light grey one */
-.pub-summary mark { color: var(--ink); font-weight: 700; padding: 0 2px; margin: 0 -2px; background: linear-gradient(transparent 55%, var(--c, var(--hl-grey)) 55%, var(--c, var(--hl-grey)) 92%, transparent 92%); }
+.pub-summary mark { color: var(--ink); font-weight: 700; padding: 0 2px; margin: 0 -2px; background: linear-gradient(transparent 55%, var(--c, var(--c-preprint)) 55%, var(--c, var(--c-preprint)) 92%, transparent 92%); }
 .pub-links { display: flex; flex-wrap: wrap; gap: 26px; margin-top: 18px; }
 .pub-links a, .pub-links button {
   font-size: 10.5px; color: var(--ink); background: none; border: none; padding: 0; cursor: pointer;
