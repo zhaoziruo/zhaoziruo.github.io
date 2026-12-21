@@ -7,6 +7,8 @@
 #   summary                      — optional one- or two-sentence summary; wrap key phrases in <mark>…</mark>
 #                                  to show them in the accent colour
 #   pdf, arxiv, openreview, code, page — optional links, each becomes a button
+#   topic                        — optional: key of the research interest it belongs to (reasoning, agents,
+#                                  evaluation); colours its venue tag and highlighted phrases to match
 #   notes                        — optional highlight, e.g. "Oral" / "Spotlight"
 #   bibtex                       — optional BibTeX text; adds a "BibTeX" button that expands it
 
@@ -15,6 +17,7 @@ main:
   - title: "Cost or Coverage: Agent Orchestration under Access Scopes"
     authors: "<strong>Ziruo Zhao</strong>, Zining Zhu"
     conference: "International Conference on Learning Representations <strong>(ICLR)</strong>, 2027."
+    topic: agents
     badge: "ICLR 2027"
     summary: >-
       An evaluation framework for multi-agent LLM systems in retrieval-augmented settings. Controlled experiments
@@ -35,6 +38,7 @@ main:
   - title: "Towards Fine-grained and Robust Detection of Human–AI Co-authorship"
     authors: "<strong>Ziruo Zhao</strong>, Jie Fu, Wendy Hui Wang, Zining Zhu"
     conference: "Findings of the Association for Computational Linguistics: <strong>EMNLP 2026</strong>, pp. 28981–28998, 2026."
+    topic: evaluation
     badge: "EMNLP 2026 Findings"
     summary: >-
       A <mark>four-class provenance framework</mark> that tells apart levels of AI involvement in co-authored text,

@@ -1,10 +1,15 @@
 # Research interests, shown as a short list.
+# `key` links an interest to papers (set `topic:` on a paper in publications.yml to the same key);
+# each key has its own colour, set in assets/css/style.scss (--c-<key>).
 
 - title: "LLM Reasoning"
+  key: reasoning
   desc: "Long-horizon and multi-turn reasoning"
 
 - title: "Agentic Systems"
+  key: agents
   desc: "Adaptive orchestration"
 
 - title: "LLM Evaluation"
+  key: evaluation
   desc: "Capabilities, efficiency, reliability, and robustness"

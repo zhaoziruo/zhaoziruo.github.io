@@ -1,8 +1,10 @@
 <ol class="pubs">
 {% for pub in site.data.publications.main %}
-  <li class="pub">
+  {% assign topic = site.data.research | where: "key", pub.topic | first %}
+  <li class="pub{% if topic %} c-{{ topic.key }}{% endif %}">
     <div class="pub-body">
       {% if pub.badge %}<span class="label{% if pub.badge_style == 'preprint' %} label-muted{% else %} label-venue{% endif %}">{{ pub.badge }}</span>{% endif %}
+      {% if topic %}<span class="pub-topic">{{ topic.title }}</span>{% endif %}
       {% if pub.notes %}<span class="label label-note">{{ pub.notes }}</span>{% endif %}
       <div class="pub-title">{% if pub.pdf %}<a href="{{ pub.pdf }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</div>
       <div class="pub-authors">{{ pub.authors }}</div>
