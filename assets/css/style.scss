@@ -66,10 +66,10 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
   max-width: 1180px; height: 100%; margin: 0 auto; padding: 0 40px;
   display: flex; align-items: center; justify-content: space-between;
 }
-/* logo: tracked capitals around an italic "Rosie" at the same size (its R matches the capitals) */
+/* logo: bold tracked capitals around a slightly larger italic "Rosie" */
 .nav-mark { font: 400 13px/1 var(--sans); color: var(--ink); text-decoration: none; white-space: nowrap; }
 .nav-mark span { font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
-.nav-mark i { letter-spacing: .05em; margin: 0 5.5px 0 3.5px; }   /* +3.5px each side; the right side also makes up for the capitals' wider tracking */
+.nav-mark i { font-size: 14px; letter-spacing: .05em; margin: 0 5.5px 0 3.5px; }   /* one size up from the capitals; +3.5px each side, the right also makes up for the capitals' wider tracking */
 .nav-mark:hover { opacity: .75; }
 .nav-links { display: flex; gap: 34px; }
 .nav-links a { font-size: 10.5px; color: var(--muted); text-decoration: none; }
