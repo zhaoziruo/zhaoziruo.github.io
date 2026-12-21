@@ -10,6 +10,6 @@
   key: agents
   desc: "Adaptive orchestration"
 
-- title: "LLM Evaluation"
-  key: evaluation
-  desc: "Capabilities, efficiency, reliability, and robustness"
+- title: "AI Text Provenance"
+  key: provenance
+  desc: "Detecting AI involvement in human–AI co-authored text"
