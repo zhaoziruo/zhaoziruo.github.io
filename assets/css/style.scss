@@ -69,7 +69,7 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
 /* logo: tracked capitals around an italic "Rosie" at the same size (its R matches the capitals) */
 .nav-mark { font: 400 13px/1 var(--sans); color: var(--ink); text-decoration: none; white-space: nowrap; }
 .nav-mark span { font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
-.nav-mark i { letter-spacing: .12em; margin-right: .08em; }   /* evens out the gaps on both sides */
+.nav-mark i { letter-spacing: .05em; margin: 0 5.5px 0 3.5px; }   /* +3.5px each side; the right side also makes up for the capitals' wider tracking */
 .nav-mark:hover { opacity: .75; }
 .nav-links { display: flex; gap: 34px; }
 .nav-links a { font-size: 10.5px; color: var(--muted); text-decoration: none; }
