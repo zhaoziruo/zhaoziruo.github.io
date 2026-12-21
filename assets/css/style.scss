@@ -13,7 +13,7 @@
   --text: #242321;      /* body text: soft black */
   --muted: #706f6b;     /* labels, secondary text: neutral grey */
   --soft: #f4f2ed;      /* BibTeX panel */
-  --c-preprint: #b0cbe6; /* light blue: preprints / papers without a topic */
+  --c-preprint: #c9dcef; /* light blue: preprints / papers without a topic */
   /* one colour per research interest; papers with a matching `topic` use it for their tag and highlights */
   --c-reasoning: #f6dd83;   /* cream yellow */
   --c-agents: #b5d3a9;      /* sage green */
@@ -29,7 +29,7 @@ html[data-theme="black"] {
   --text: #d8d0c1;
   --muted: #8e877b;
   --soft: #1e1d1b;
-  --c-preprint: #b0cbe6;
+  --c-preprint: #c9dcef;
   --c-reasoning: #f6dd83;
   --c-agents: #b5d3a9;
   --c-provenance: #e5acac;
