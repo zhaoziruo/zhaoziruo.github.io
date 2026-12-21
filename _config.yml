@@ -7,8 +7,8 @@ location: Hoboken, NJ
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: Ziruo Zhao, Stevens Institute of Technology, large language models, LLM reasoning, agentic systems, LLM evaluation
-description: Ziruo Zhao is a Ph.D. student in Computer Science at Stevens Institute of Technology, working on LLM reasoning, agentic systems, and evaluation.
+keywords: Ziruo Zhao, Rosie Zhao, large language models, LLM reasoning, agent orchestration, AI provenance
+description: Ziruo (Rosie) Zhao is a Ph.D. student in Computer Science at Stevens Institute of Technology, working on LLM reasoning, agent orchestration, and AI provenance.
 canonical: https://zhaoziruo.github.io/
 
 # Links 
@@ -18,11 +18,8 @@ google_scholar: https://scholar.google.com/citations?user=g1XllvMAAAAJ
 github_link: https://github.com/zhaoziruo
 linkedin: https://www.linkedin.com/in/ziruo-zhao
 
-# Images (e.g., your profile picture and your website's favicon) 
-# "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
+# Profile picture. The tab icon is /favicon.ico plus assets/img/favicon-192.png and apple-touch-icon.png (see _layouts/homepage.html).
 avatar: ./assets/img/android-chrome-512x512-1.png
-favicon: ./assets/img/favicon.png
-favicon_dark: ./assets/img/favicon-dark.png
 
 # Colour theme: "cream" (cream paper, black ink) or "black" (black page, cream ink)
 theme_color: cream
