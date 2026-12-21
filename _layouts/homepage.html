@@ -44,7 +44,7 @@
         {% if site.avatar %}<img class="photo" src="{{ site.avatar }}" alt="{{ site.title }}">{% endif %}
         <h1>{{ site.title }}</h1>
         {% if site.position %}<div class="position">{{ site.position }}</div>{% endif %}
-        {% if site.affiliation %}<a class="affiliation" href="{{ site.affiliation_link }}" target="_blank" rel="noopener">{{ site.affiliation }}</a>{% endif %}
+        {% if site.affiliation %}<div class="affiliation">{{ site.affiliation }}</div>{% endif %}
 
         <ul class="facts">
           {% if site.tagline %}<li><span>Focus</span>{{ site.tagline }}</li>{% endif %}
@@ -60,7 +60,6 @@
           {% if site.cv_link %}<a href="{{ site.cv_link }}" target="_blank" rel="noopener" title="CV" aria-label="CV"><i class="ai ai-cv"></i></a>{% endif %}
         </div>
 
-        <div class="updated">Last updated: {{ site.time | date: "%b %Y" }}</div>
       </aside>
 
       <main>
