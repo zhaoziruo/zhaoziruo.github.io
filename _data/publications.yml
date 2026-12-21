@@ -4,9 +4,8 @@
 #   title, authors, conference   — text shown on the page (HTML allowed)
 #   badge                        — short venue label shown above the title
 #   badge_style                  — "venue" (filled) or "preprint" (light)
-#   tile / tile_year             — text on the placeholder thumbnail
-#   image                        — optional: path to a teaser figure, e.g. ./assets/img/teasers/iclr27.png
-#                                  (replaces the gradient placeholder)
+#   summary                      — optional one- or two-sentence summary; wrap key phrases in <mark>…</mark>
+#                                  to show them in the accent colour
 #   pdf, arxiv, openreview, code, page — optional links, each becomes a button
 #   notes                        — optional highlight, e.g. "Oral" / "Spotlight"
 #   bibtex                       — optional BibTeX text; adds a "BibTeX" button that expands it
@@ -17,10 +16,11 @@ main:
     authors: "<strong>Ziruo Zhao</strong>, Zining Zhu"
     conference: "International Conference on Learning Representations <strong>(ICLR)</strong>, 2027."
     badge: "ICLR 2027"
+    summary: >-
+      An evaluation framework for multi-agent LLM systems in retrieval-augmented settings. Controlled experiments
+      vary <mark>information access</mark> and <mark>cost signals</mark> to isolate how an orchestrator assigns agents,
+      weighing task completion against resource efficiency.
     badge_style: venue
-    tile: "ICLR"
-    image: ./assets/img/teasers/iclr2027_cost_or_coverage.webp
-    tile_year: "2027"
     pdf: "https://openreview.net/pdf?id=sayIgYD0hi"
     openreview: "https://openreview.net/forum?id=sayIgYD0hi"
     bibtex: |
@@ -34,18 +34,20 @@ main:
 
   - title: "Towards Fine-grained and Robust Detection of Human–AI Co-authorship"
     authors: "<strong>Ziruo Zhao</strong>, Jie Fu, Wendy Hui Wang, Zining Zhu"
-    conference: "Findings of the Conference on Empirical Methods in Natural Language Processing <strong>(EMNLP)</strong>, 2026."
+    conference: "Findings of the Association for Computational Linguistics: <strong>EMNLP 2026</strong>, pp. 28981–28998, 2026."
     badge: "EMNLP 2026 Findings"
+    summary: >-
+      A <mark>four-class provenance framework</mark> that tells apart levels of AI involvement in co-authored text,
+      from surface edits to discourse restructuring. Training-data augmentation lifts F1 under adversarial
+      paraphrasing from <mark>0.756 to 0.951</mark>.
     badge_style: venue
-    tile: "EMNLP"
-    image: ./assets/img/teasers/emnlp2026_coauthorship.webp
-    tile_year: "2026"
     pdf: "https://aclanthology.org/2026.findings-emnlp.1365.pdf"
     bibtex: |
       @inproceedings{zhao2026towards,
         title={Towards Fine-grained and Robust Detection of Human--AI Co-authorship},
         author={Zhao, Ziruo and Fu, Jie and Wang, Wendy Hui and Zhu, Zining},
         booktitle={Findings of the Association for Computational Linguistics: EMNLP 2026},
+        pages={28981--28998},
         year={2026},
         url={https://aclanthology.org/2026.findings-emnlp.1365/}
       }
@@ -54,10 +56,11 @@ main:
     authors: "<strong>Ziruo Zhao</strong>"
     conference: "arXiv preprint, 2025."
     badge: "Preprint"
+    summary: >-
+      The theoretical limits of contrastive learning when an adversary modifies or replaces training samples.
+      PAC and VC-dimension analysis give <mark>lower and upper sample-complexity bounds</mark>, plus
+      <mark>data-dependent bounds</mark> for ℓ2-based objectives.
     badge_style: preprint
-    tile: "arXiv"
-    image: ./assets/img/teasers/arxiv2025_nasty_noise.webp
-    tile_year: "2025"
     pdf: "https://arxiv.org/pdf/2502.17872"
     arxiv: "https://arxiv.org/abs/2502.17872"
     bibtex: |
