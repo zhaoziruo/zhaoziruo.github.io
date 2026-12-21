@@ -20,7 +20,7 @@ main:
     topic: agents
     badge: "ICLR 2027"
     summary: >-
-      We introduce a benchmark to evaluate how LLMs coordinate specialized agents under <mark>heterogeneous information access and resource constraints</mark>. We identify two distinct orchestration behaviors, <mark>narrow commitment and broad hedging</mark>, revealing a fundamental challenge in balancing evidence coverage and resource efficiency. We further examine how different forms of feedback influence subsequent routing decisions.
+      We introduce a benchmark to evaluate how LLMs coordinate specialized agents under <mark>heterogeneous information access</mark> and resource constraints. We identify two distinct orchestration behaviors, <mark>narrow commitment and broad hedging</mark>, revealing a fundamental challenge in balancing evidence coverage and resource efficiency. We further examine how different forms of feedback influence subsequent routing decisions.
     badge_style: venue
 
   - title: "Towards Fine-grained and Robust Detection of Human–AI Co-authorship"
@@ -29,7 +29,7 @@ main:
     topic: provenance
     badge: "EMNLP 2026 Findings"
     summary: >-
-      We introduce a <mark>fine-grained text provenance framework</mark> that distinguishes varying degrees of AI involvement, from surface-level polishing to discourse restructuring. We investigate how <mark>adversarial paraphrasing</mark> blurs the boundaries between co-authorship categories and demonstrate that <mark>adversarial data augmentation</mark> improves detection robustness and generalization across text generators.
+      We introduce a <mark>fine-grained text provenance framework</mark> that distinguishes varying degrees of AI involvement, from surface-level polishing to discourse restructuring. We investigate how adversarial paraphrasing blurs the boundaries between co-authorship categories and demonstrate that <mark>adversarial data augmentation</mark> improves detection robustness and generalization across text generators.
     badge_style: venue
     pdf: "https://aclanthology.org/2026.findings-emnlp.1365.pdf"
     bibtex: |
@@ -47,7 +47,7 @@ main:
     conference: "arXiv preprint, 2025."
     badge: "Preprint"
     summary: >-
-      We study the theoretical limits of contrastive learning under <mark>adversarial sample corruption</mark>. Using PAC learning and VC-dimension analysis, we establish <mark>upper and lower bounds on sample complexity</mark> and characterize the conditions under which reliable learning remains possible. We further derive <mark>data-dependent generalization bounds</mark> for contrastive learning with multiple negative samples.
+      We study the theoretical limits of contrastive learning under <mark>adversarial sample corruption</mark>. Using PAC learning and VC-dimension analysis, we establish upper and lower bounds on <mark>sample complexity</mark> and characterize the conditions under which reliable learning remains possible. We further derive <mark>data-dependent generalization bounds</mark> for contrastive learning with multiple negative samples.
     badge_style: preprint
     pdf: "https://arxiv.org/pdf/2502.17872"
     bibtex: |
