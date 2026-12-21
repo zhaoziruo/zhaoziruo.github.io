@@ -90,12 +90,11 @@ main { flex: 1; min-width: 0; }
 
 .section-title { margin: 112px 0 36px; font: 400 44px/1.05 var(--display); color: var(--ink); letter-spacing: -.015em; }
 
-/* research interests — line drawings, vertical */
-.interests { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 36px; }
-.interests li { display: flex; gap: 30px; align-items: center; }
-.line-icon { flex: none; width: 56px; height: 56px; color: var(--ink); }
-.line-icon svg { width: 100%; height: 100%; display: block; }
-.interests b { display: block; font: 700 20px/1.35 var(--sans); color: var(--ink); }
+/* research interests — a small dot beside each title */
+.interests { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 28px; }
+.interests li { padding-left: 26px; }
+.interests b { position: relative; display: block; font: 700 20px/1.35 var(--sans); color: var(--ink); }
+.interests b::before { content: ""; position: absolute; left: -26px; top: calc(.675em - 3px); width: 6px; height: 6px; border-radius: 50%; background: var(--ink); }
 .interests small { display: block; margin-top: 4px; font-size: 15px; color: var(--muted); }
 
 /* news */
@@ -154,7 +153,7 @@ main { flex: 1; min-width: 0; }
 .education li::after { content: ""; position: absolute; left: 5px; top: 19.5px; bottom: -8.5px; width: 1px; background: var(--muted); opacity: .45; }
 .education li:last-child::after { display: none; }
 .education b { display: block; font: 700 21px/1.35 var(--sans); color: var(--ink); }
-.education small { display: block; margin-top: 4px; font-size: 15px; color: var(--muted); }
+.education small { display: block; margin-top: 4px; font: italic 400 17px/1.5 var(--serif); color: var(--muted); }
 .years { flex: none; font-size: 10.5px; color: var(--muted); }
 
 footer { margin-top: 140px; font-size: 9.5px; color: var(--muted); }
@@ -192,7 +191,6 @@ footer a:hover { color: var(--ink); }
   .education li { flex-direction: column; gap: 2px; }
   .education b { font-size: 18px; }
   .interests b { font-size: 18px; }
-  .line-icon { width: 46px; height: 46px; }
 }
 @media print {
   .topnav, .social, .pub-links { display: none; }

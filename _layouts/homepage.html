@@ -75,8 +75,7 @@
           <ul class="interests">
             {% for item in site.data.research %}
             <li>
-              <span class="line-icon">{% include icons/{{ item.icon }}.svg %}</span>
-              <span><b>{{ item.title }}</b><small>{{ item.desc }}</small></span>
+              <b>{{ item.title }}</b><small>{{ item.desc }}</small>
             </li>
             {% endfor %}
           </ul>

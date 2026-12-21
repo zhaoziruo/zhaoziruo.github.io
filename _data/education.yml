@@ -1,13 +1,13 @@
-# Education, most recent first. Fill in `years` (e.g. "2025 – Present") when you like; leave empty to hide.
+# Education, most recent first. `years` is shown at the right of each row; leave it empty to hide.
 
 - school: "Stevens Institute of Technology"
   degree: "Ph.D. in Computer Science"
-  years: ""
+  years: "Sep 2023 – Present"
 
 - school: "University of Southern California"
   degree: "M.S. in Spatial Economics"
-  years: ""
+  years: "Jan 2021 – Dec 2022"
 
 - school: "Imperial College London"
   degree: "B.Sc. in Mathematics with Statistics"
-  years: ""
+  years: "Aug 2016 – Aug 2019"

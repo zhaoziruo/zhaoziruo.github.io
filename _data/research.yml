@@ -1,13 +1,10 @@
-# Research interests. `icon` is the name of a line drawing in _includes/icons/ (reasoning, agents, evaluation).
+# Research interests, shown as a short list.
 
 - title: "LLM Reasoning"
   desc: "Long-horizon and multi-turn reasoning"
-  icon: reasoning
 
 - title: "Agentic Systems"
   desc: "Adaptive orchestration"
-  icon: agents
 
 - title: "LLM Evaluation"
   desc: "Capabilities, efficiency, reliability, and robustness"
-  icon: evaluation
