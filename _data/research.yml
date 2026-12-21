@@ -6,7 +6,7 @@
   key: reasoning
   desc: "Long-horizon and multi-turn reasoning"
 
-- title: "Multi-Agent Orchestration"
+- title: "Agent Orchestration"
   key: agents
   desc: "Diagnosing and improving how LLMs coordinate agents under cost and access constraints"
 
