@@ -1,20 +1,13 @@
 <ol class="pubs">
 {% for pub in site.data.publications.main %}
   <li class="pub">
-    <div class="pub-side">
-      {% if pub.image %}
-      <a class="pub-img-link" href="{{ pub.image }}" target="_blank" rel="noopener" title="Open full figure"><img class="pub-img" src="{{ pub.image }}" alt="Figure: {{ pub.title }}" loading="lazy"></a>
-      {% else %}
-      <span class="pub-venue-big">{{ pub.tile }}</span>
-      <span class="pub-year">{{ pub.tile_year }}</span>
-      {% endif %}
-    </div>
     <div class="pub-body">
-      {% if pub.badge %}<span class="label{% if pub.badge_style == 'preprint' %} label-muted{% endif %}">{{ pub.badge }}</span>{% endif %}
+      {% if pub.badge %}<span class="label{% if pub.badge_style == 'preprint' %} label-muted{% else %} label-venue{% endif %}">{{ pub.badge }}</span>{% endif %}
       {% if pub.notes %}<span class="label label-note">{{ pub.notes }}</span>{% endif %}
       <div class="pub-title">{% if pub.pdf %}<a href="{{ pub.pdf }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</div>
       <div class="pub-authors">{{ pub.authors }}</div>
       <div class="pub-venue">{{ pub.conference }}</div>
+      {% if pub.summary %}<p class="pub-summary">{{ pub.summary | strip }}</p>{% endif %}
       <div class="pub-links">
         {% if pub.pdf %}<a href="{{ pub.pdf }}" target="_blank" rel="noopener">PDF</a>{% endif %}
         {% if pub.arxiv %}<a href="{{ pub.arxiv }}" target="_blank" rel="noopener">arXiv</a>{% endif %}
