@@ -4,12 +4,12 @@
 
 - title: "LLM Reasoning"
   key: reasoning
-  desc: "Long-horizon and multi-turn reasoning"
+  desc: "Long-horizon reasoning and decision-making in complex, multi-turn environments."
 
 - title: "Agent Orchestration"
   key: agents
-  desc: "Diagnosing and improving how LLMs coordinate agents under cost and access constraints"
+  desc: "Coordination, collaboration, and resource allocation in multi-agent LLM systems."
 
 - title: "AI Provenance"
   key: provenance
-  desc: "Tracing AI involvement in human–AI co-created work, from text to ideas"
+  desc: "Understanding and tracing AI contributions to human–AI collaborative work."
