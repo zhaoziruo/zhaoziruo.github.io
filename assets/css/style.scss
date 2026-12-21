@@ -77,7 +77,8 @@ section { scroll-margin-top: calc(var(--nav-h) + 24px); }
 /* ---------- left: profile ---------- */
 .profile { width: 260px; flex: none; position: sticky; top: calc(var(--nav-h) + 56px); }
 .photo { width: 168px; height: 168px; border-radius: 50%; object-fit: cover; display: block; }
-.profile h1 { font: 400 40px/1.05 var(--display); color: var(--ink); margin: 34px 0 16px; letter-spacing: .015em; }
+.profile h1 { font: 400 34px/1.1 var(--display); color: var(--ink); margin: 34px 0 16px; letter-spacing: .015em; white-space: nowrap; }
+.profile h1 .nick { font-style: italic; font-size: .62em; letter-spacing: .01em; }
 .position { display: block; font-size: 10.5px; color: var(--ink); }
 .affiliation { display: block; margin-top: 6px; font-size: 10.5px; line-height: 1.5; white-space: nowrap; color: var(--ink); text-decoration: none; }
 .facts { list-style: none; padding: 0; margin: 40px 0 0; display: flex; flex-direction: column; gap: 18px; }
@@ -192,7 +193,7 @@ footer a:hover { color: var(--ink); }
   .shell { flex-direction: column; align-items: stretch; gap: 64px; padding: 40px 24px 40px; }
   .profile { position: static; width: auto; display: grid; grid-template-columns: 112px 1fr; column-gap: 24px; align-items: center; }
   .photo { grid-row: span 3; width: 112px; height: 112px; }
-  .profile h1 { margin: 0 0 8px; font-size: 32px; }
+  .profile h1 { margin: 0 0 8px; font-size: 32px; white-space: normal; }
   .facts, .social, .updated { grid-column: 1 / -1; }
   .affiliation { white-space: normal; }
   .facts { margin-top: 32px; }
