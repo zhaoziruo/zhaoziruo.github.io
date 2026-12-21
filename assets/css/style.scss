@@ -133,7 +133,7 @@ main { flex: 1; min-width: 0; }
 .pub-authors { margin-top: 14px; font-size: 15.5px; }
 .pub-venue { font: italic 400 15px/1.5 var(--sans); color: var(--muted); }
 .pub-venue strong { color: var(--muted); font-weight: 400; }
-.pub-summary { margin: 14px 0 0; max-width: 680px; font-size: 15.5px; line-height: 1.7; color: var(--text); }
+.pub-summary { margin: 14px 0 0; font-size: 15.5px; line-height: 1.7; color: var(--text); }
 /* highlighter stroke in the topic colour; papers without a topic get a light grey one */
 .pub-summary mark { color: var(--ink); font-weight: 700; padding: 0 2px; margin: 0 -2px; background: linear-gradient(transparent 55%, var(--c, var(--c-preprint)) 55%, var(--c, var(--c-preprint)) 92%, transparent 92%); }
 .pub-links { display: flex; flex-wrap: wrap; gap: 26px; margin-top: 18px; }

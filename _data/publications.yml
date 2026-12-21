@@ -22,15 +22,6 @@ main:
     summary: >-
       We introduce a benchmark to evaluate how LLMs coordinate specialized agents under <mark>heterogeneous information access and resource constraints</mark>. We identify two distinct orchestration behaviors, <mark>narrow commitment and broad hedging</mark>, revealing a fundamental challenge in balancing evidence coverage and resource efficiency. We further examine how different forms of feedback influence subsequent routing decisions.
     badge_style: venue
-    pdf: "https://openreview.net/pdf?id=sayIgYD0hi"
-    bibtex: |
-      @inproceedings{zhao2027cost,
-        title={Cost or Coverage: Agent Orchestration under Access Scopes},
-        author={Zhao, Ziruo and Zhu, Zining},
-        booktitle={The Fifteenth International Conference on Learning Representations},
-        year={2027},
-        url={https://openreview.net/forum?id=sayIgYD0hi}
-      }
 
   - title: "Towards Fine-grained and Robust Detection of Human–AI Co-authorship"
     authors: "<strong>Ziruo Zhao</strong>, Jie Fu, Wendy Hui Wang, Zining Zhu"
