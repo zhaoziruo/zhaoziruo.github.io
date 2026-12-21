@@ -23,7 +23,6 @@ main:
       We introduce a benchmark to evaluate how LLMs coordinate specialized agents under <mark>heterogeneous information access and resource constraints</mark>. We identify two distinct orchestration behaviors, <mark>narrow commitment and broad hedging</mark>, revealing a fundamental challenge in balancing evidence coverage and resource efficiency. We further examine how different forms of feedback influence subsequent routing decisions.
     badge_style: venue
     pdf: "https://openreview.net/pdf?id=sayIgYD0hi"
-    openreview: "https://openreview.net/forum?id=sayIgYD0hi"
     bibtex: |
       @inproceedings{zhao2027cost,
         title={Cost or Coverage: Agent Orchestration under Access Scopes},
@@ -35,7 +34,7 @@ main:
 
   - title: "Towards Fine-grained and Robust Detection of Human–AI Co-authorship"
     authors: "<strong>Ziruo Zhao</strong>, Jie Fu, Wendy Hui Wang, Zining Zhu"
-    conference: "Findings of the Association for Computational Linguistics: <strong>EMNLP 2026</strong>, pp. 28981–28998, 2026."
+    conference: "Findings of the Conference on Empirical Methods in Natural Language Processing <strong>(EMNLP)</strong>, 2026."
     topic: provenance
     badge: "EMNLP 2026 Findings"
     summary: >-
@@ -60,7 +59,6 @@ main:
       We study the theoretical limits of contrastive learning under <mark>adversarial sample corruption</mark>. Using PAC learning and VC-dimension analysis, we establish <mark>upper and lower bounds on sample complexity</mark> and characterize the conditions under which reliable learning remains possible. We further derive <mark>data-dependent generalization bounds</mark> for contrastive learning with multiple negative samples.
     badge_style: preprint
     pdf: "https://arxiv.org/pdf/2502.17872"
-    arxiv: "https://arxiv.org/abs/2502.17872"
     bibtex: |
       @article{zhao2025contrastive,
         title={Contrastive Learning with Nasty Noise},
