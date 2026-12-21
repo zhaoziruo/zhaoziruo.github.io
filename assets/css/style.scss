@@ -145,11 +145,14 @@ main { flex: 1; min-width: 0; }
 .education { list-style: none; padding: 0; margin: 0; }
 .education li { position: relative; display: grid; grid-template-columns: 176px minmax(0, 1fr); column-gap: 32px; align-items: start; padding-bottom: 38px; }
 .education li:last-child { padding-bottom: 0; }
-.education li::after {
-  content: ""; position: absolute; left: 88px; top: 14px; bottom: -14px; width: 1px;
-  background: repeating-linear-gradient(to bottom, var(--muted) 0 3px, transparent 3px 8px); opacity: .8;
+/* dashed segments run between the pills with a small gap, and stick out a little above the first and below the last */
+.education li::before, .education li::after {
+  content: ""; position: absolute; left: 88px; width: 1px;
+  background: repeating-linear-gradient(to bottom, var(--muted) 0 3px, transparent 3px 7px); opacity: .8;
 }
-.education li:last-child::after { display: none; }
+.education li::after { top: 36px; bottom: 7px; }
+.education li:last-child::after { bottom: auto; height: 17px; }
+.education li:first-child::before { top: -24px; height: 17px; }
 .years {
   position: relative; z-index: 1; box-sizing: border-box; text-align: center; white-space: nowrap;
   padding: 6px 12px 5px; border: 1px solid var(--muted); border-radius: 999px;
@@ -190,7 +193,7 @@ footer a:hover { color: var(--ink); }
   .pub-title { font-size: 17px; }
   .news li { flex-direction: column; gap: 0; }
   .education li { grid-template-columns: 1fr; row-gap: 12px; }
-  .education li::after { display: none; }
+  .education li::before, .education li::after { display: none; }
   .years { justify-self: start; }
   .education b { font-size: 18px; }
   .interests b { font-size: 18px; }
