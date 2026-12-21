@@ -141,20 +141,20 @@ main { flex: 1; min-width: 0; }
 }
 
 /* education */
-/* timeline: a dot per school, joined by a hairline; the current one is filled */
+/* timeline: a date pill per school, joined by a hairline; the current one is filled */
 .education { list-style: none; padding: 0; margin: 0; }
-.education li { position: relative; display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 0 0 38px 36px; }
+.education li { position: relative; display: grid; grid-template-columns: 176px minmax(0, 1fr); column-gap: 32px; align-items: start; padding-bottom: 38px; }
 .education li:last-child { padding-bottom: 0; }
-.education li::before {
-  content: ""; position: absolute; left: 0; top: 8.5px; z-index: 1; box-sizing: border-box;
-  width: 11px; height: 11px; border-radius: 50%; border: 1.3px solid var(--ink); background: var(--paper);
-}
-.education li:first-child::before { background: var(--ink); }
-.education li::after { content: ""; position: absolute; left: 5px; top: 19.5px; bottom: -8.5px; width: 1px; background: var(--muted); opacity: .45; }
+.education li::after { content: ""; position: absolute; left: 88px; top: 14px; bottom: -14px; width: 1px; background: var(--muted); opacity: .45; }
 .education li:last-child::after { display: none; }
+.years {
+  position: relative; z-index: 1; box-sizing: border-box; text-align: center; white-space: nowrap;
+  padding: 6px 12px 5px; border: 1px solid var(--muted); border-radius: 999px;
+  font-size: 10px; line-height: 16px; letter-spacing: .14em; color: var(--muted); background: var(--paper);
+}
+.education li:first-child .years { background: var(--muted); color: var(--paper); }
 .education b { display: block; font: 700 21px/1.35 var(--sans); color: var(--ink); }
 .education small { display: block; margin-top: 4px; font: italic 400 17px/1.5 var(--serif); color: var(--muted); }
-.years { flex: none; font-size: 10.5px; color: var(--muted); }
 
 footer { margin-top: 140px; font-size: 9.5px; color: var(--muted); }
 footer a { color: var(--muted); text-decoration: none; }
@@ -186,7 +186,9 @@ footer a:hover { color: var(--ink); }
   .section-title { font-size: 34px; margin: 80px 0 28px; }
   .pub-title { font-size: 17px; }
   .news li { flex-direction: column; gap: 0; }
-  .education li { flex-direction: column; gap: 2px; }
+  .education li { grid-template-columns: 1fr; row-gap: 12px; }
+  .education li::after { display: none; }
+  .years { justify-self: start; }
   .education b { font-size: 18px; }
   .interests b { font-size: 18px; }
 }

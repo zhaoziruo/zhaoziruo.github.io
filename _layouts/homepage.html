@@ -107,8 +107,8 @@
           <ul class="education">
             {% for item in site.data.education %}
             <li>
+              {% if item.years and item.years != "" %}<span class="years">{{ item.years }}</span>{% else %}<span></span>{% endif %}
               <span><b>{{ item.school }}</b><small>{{ item.degree }}</small></span>
-              {% if item.years and item.years != "" %}<span class="years">{{ item.years }}</span>{% endif %}
             </li>
             {% endfor %}
           </ul>
