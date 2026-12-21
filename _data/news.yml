@@ -1,7 +1,7 @@
 # News, newest first. Set `new: true` to show a "NEW" tag. Text may contain HTML.
+# The list scrolls inside its own box once it is taller than about three items.
 
 - date: "Dec 2026"
-  new: true
   text: "Our paper on agent orchestration under access scopes was accepted to ICLR 2027."
 
 - date: "Aug 2026"

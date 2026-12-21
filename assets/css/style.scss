@@ -116,7 +116,12 @@ main { flex: 1; min-width: 0; }
 .interests small { display: block; margin-top: 4px; font-size: 17px; color: var(--muted); }
 
 /* news */
-.news { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 16px; }
+.news { list-style: none; padding: 0 14px 0 0; margin: 0; display: flex; flex-direction: column; gap: 16px;
+  max-height: 232px; overflow-y: auto; scrollbar-width: thin; scrollbar-color: #d6d3cc transparent; }
+/* soft fade at the bottom while there is more to scroll (class set by a small script in the layout) */
+.news.has-more { -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 48px), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - 48px), transparent); }
+.news::-webkit-scrollbar { width: 6px; }
+.news::-webkit-scrollbar-thumb { background: #d6d3cc; border-radius: 3px; }
 .news li { display: flex; gap: 36px; font-size: 17px; }
 .date { flex: none; width: 96px; font-size: 10.5px; color: var(--muted); line-height: 29px; }
 .tag-new { margin-right: 10px; font-size: 10px; color: var(--ink); }

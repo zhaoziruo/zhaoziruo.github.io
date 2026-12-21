@@ -95,6 +95,16 @@
             {% endfor %}
           </ul>
         </section>
+        <script>
+          (function () {
+            var box = document.querySelector('.news');
+            if (!box) return;
+            function update() { box.classList.toggle('has-more', box.scrollTop + box.clientHeight < box.scrollHeight - 2); }
+            box.addEventListener('scroll', update, { passive: true });
+            window.addEventListener('resize', update);
+            update();
+          })();
+        </script>
         {% endif %}
 
         <section id="publications">
