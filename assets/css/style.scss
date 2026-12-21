@@ -141,11 +141,14 @@ main { flex: 1; min-width: 0; }
 }
 
 /* education */
-/* timeline: a date pill per school, joined by a hairline; the current one is filled */
+/* timeline: a date pill per school, joined by a dashed line; the current one is filled */
 .education { list-style: none; padding: 0; margin: 0; }
 .education li { position: relative; display: grid; grid-template-columns: 176px minmax(0, 1fr); column-gap: 32px; align-items: start; padding-bottom: 38px; }
 .education li:last-child { padding-bottom: 0; }
-.education li::after { content: ""; position: absolute; left: 88px; top: 14px; bottom: -14px; width: 1px; background: var(--muted); opacity: .45; }
+.education li::after {
+  content: ""; position: absolute; left: 88px; top: 14px; bottom: -14px; width: 1px;
+  background: repeating-linear-gradient(to bottom, var(--muted) 0 3px, transparent 3px 8px); opacity: .8;
+}
 .education li:last-child::after { display: none; }
 .years {
   position: relative; z-index: 1; box-sizing: border-box; text-align: center; white-space: nowrap;
