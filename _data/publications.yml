@@ -22,6 +22,7 @@ main:
     summary: >-
       We introduce <mark>CoC-Bench</mark>, a benchmark for evaluating how LLMs identify relevant information sources and allocate agents under overlapping access scopes and varying costs. We uncover two distinct orchestration behaviors, <mark>narrow commitment and broad hedging</mark>, that expose a trade-off between evidence coverage and resource efficiency. We further examine how outcome and cost feedback shape subsequent routing decisions. Our findings show that LLMs respond effectively to individual source or cost signals but struggle to jointly optimize coverage and cost.
     badge_style: venue
+    code: "https://github.com/zhaoziruo/cost-or-coverage"
 
   - title: "Towards Fine-grained and Robust Detection of Human–AI Co-authorship"
     authors: "<strong>Ziruo Zhao</strong>, Jie Fu, Wendy Hui Wang, Zining Zhu"
@@ -32,15 +33,7 @@ main:
       We introduce a <mark>fine-grained text provenance framework</mark> that distinguishes varying degrees of AI involvement, from surface-level polishing to discourse restructuring. We investigate how adversarial paraphrasing blurs the boundaries between co-authorship categories and demonstrate that <mark>adversarial data augmentation</mark> improves detection robustness and generalization across text generators.
     badge_style: venue
     pdf: "https://aclanthology.org/2026.findings-emnlp.1365.pdf"
-    bibtex: |
-      @inproceedings{zhao2026towards,
-        title={Towards Fine-grained and Robust Detection of Human--AI Co-authorship},
-        author={Zhao, Ziruo and Fu, Jie and Wang, Wendy Hui and Zhu, Zining},
-        booktitle={Findings of the Association for Computational Linguistics: EMNLP 2026},
-        pages={28981--28998},
-        year={2026},
-        url={https://aclanthology.org/2026.findings-emnlp.1365/}
-      }
+    code: "https://github.com/zhaoziruo/CoAuthDetect"
 
   - title: "Contrastive Learning with Nasty Noise"
     authors: "<strong>Ziruo Zhao</strong>"
@@ -50,10 +43,3 @@ main:
       We study the theoretical limits of contrastive learning under <mark>adversarial sample corruption</mark>. Using PAC learning and VC-dimension analysis, we establish upper and lower bounds on <mark>sample complexity</mark> and characterize the conditions under which reliable learning remains possible. We further derive <mark>data-dependent generalization bounds</mark> for contrastive learning with multiple negative samples.
     badge_style: preprint
     pdf: "https://arxiv.org/pdf/2502.17872"
-    bibtex: |
-      @article{zhao2025contrastive,
-        title={Contrastive Learning with Nasty Noise},
-        author={Zhao, Ziruo},
-        journal={arXiv preprint arXiv:2502.17872},
-        year={2025}
-      }
