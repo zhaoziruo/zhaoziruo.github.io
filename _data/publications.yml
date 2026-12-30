@@ -22,6 +22,7 @@ main:
     summary: >-
       We introduce <mark>CoC-Bench</mark>, a benchmark for evaluating how LLMs identify relevant information sources and allocate agents under overlapping access scopes and varying costs. We uncover two distinct orchestration behaviors, <mark>narrow commitment and broad hedging</mark>, that expose a trade-off between evidence coverage and resource efficiency. We further examine how outcome and cost feedback shape subsequent routing decisions. Our findings show that LLMs respond effectively to individual source or cost signals but struggle to jointly optimize coverage and cost.
     badge_style: venue
+    pdf: "https://arxiv.org/pdf/2612.43082"
     code: "https://github.com/zhaoziruo/cost-or-coverage"
 
   - title: "Towards Fine-grained and Robust Detection of Human–AI Co-authorship"
